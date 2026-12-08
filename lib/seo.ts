@@ -102,6 +102,18 @@ export function localBusinessJsonLd() {
       ...RIZE_DISTRICTS.filter((d) => d !== 'Rize Merkez').map((name) => ({ '@type': 'City', name })),
     ],
     sameAs: [BUSINESS.instagram],
+    knowsAbout: [
+      'Elektrik tesisatı',
+      'Elektrik arıza tespiti',
+      'Kompanzasyon panosu',
+      'Reaktif enerji',
+      'Kaçak akım rölesi',
+      'Topraklama',
+      'Elektrik dağıtım panosu',
+      'LED aydınlatma',
+      'Endüstriyel elektrik',
+      'Elektrik malzemeleri',
+    ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Elektrik Hizmetleri ve Malzemeleri',

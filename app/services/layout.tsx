@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbJsonLd, servicesJsonLd } from '@/lib/seo'
 
-const title = 'Rize Elektrikçi Hizmetleri — Kompanzasyon, Tesisat, Arıza'
+const title = 'Rize Elektrikçi: Tesisat, Arıza ve Kompanzasyon'
 const description = 'Rize elektrikçi hizmetleri: kompanzasyon pano sistemleri, elektrik arıza tespiti, elektrik tesisatı, konut elektrik bakımı, LED aydınlatma kurulumu ve endüstriyel elektrik çözümleri. Rize ve tüm ilçeler.'
 
 export const metadata: Metadata = {

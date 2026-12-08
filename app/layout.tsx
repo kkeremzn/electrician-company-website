@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: title,
-    template: '%s | Temizler Elektrik Rize',
+    template: '%s | Temizler Elektrik',
   },
   description,
   keywords: [
@@ -70,9 +70,9 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/magaza.jpg',
-        width: 4032,
-        height: 3024,
+        url: '/images/og.jpg',
+        width: 1200,
+        height: 630,
         alt: 'Temizler Elektrik mağazası — Rize',
       },
     ],
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/images/magaza.jpg'],
+    images: ['/images/og.jpg'],
   },
   other: {
     'geo.region': 'TR-53',

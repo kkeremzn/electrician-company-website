@@ -9,6 +9,15 @@ import SectionTitle from '@/components/SectionTitle'
 import ProductCard from '@/components/ProductCard'
 import productsData from '@/data/products.json'
 
+const MATERIAL_GROUPS = [
+  { title: 'Kablo ve iletken', text: 'Bina tesisatı için NYA ve NYM kablolar, TTR kablolar, enerji ve sanayi kabloları.' },
+  { title: 'Sigorta ve koruma', text: 'Otomatik sigortalar, kaçak akım röleleri, şalterler ve parafudrlar.' },
+  { title: 'Pano ve dağıtım', text: 'Sigorta kutuları, dağıtım panoları ve kompanzasyon malzemeleri: kondansatör, reaktör, röle.' },
+  { title: 'Anahtar ve priz', text: 'Sıva altı ve sıva üstü anahtar ve prizler, nemli mekânlar için su geçirmez seriler.' },
+  { title: 'Aydınlatma', text: 'LED ampuller, LED paneller, LED şeritler, avizeler ve dış mekân armatürleri.' },
+  { title: 'Ölçüm ve el aletleri', text: 'Test cihazları, pense, tornavida ve tesisat için yardımcı malzemeler.' },
+]
+
 export default function ProductsPage() {
   // Sadece ilk 10 ürünü göster
   const displayedProducts = productsData.slice(0, 10)
@@ -30,6 +39,30 @@ export default function ProductsPage() {
             {displayedProducts.map((product, index) => (
               <ProductCard key={product.id} product={product} index={index} />
             ))}
+          </div>
+
+          <div className="glass rounded-2xl p-8 md:p-10 border border-neon-blue/20 mt-16 text-gray-300 leading-relaxed">
+            <h2 className="text-2xl md:text-3xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
+              Rize&apos;de Elektrik Malzemesi: Mağazamızda Neler Var?
+            </h2>
+            <p className="mb-6">
+              Rize Merkez, Atatürk Caddesi&apos;ndeki mağazamızda ev, iş yeri ve sanayi tesisleri için
+              elektrik malzemelerini bir arada bulabilirsiniz. Yukarıdaki ürünler sadece örnektir; stok ve
+              fiyat bilgisi için{' '}
+              <a href="tel:05368108553" className="text-neon-blue hover:underline">0 536 810 85 53</a>{' '}
+              numarasından bize ulaşabilirsiniz.
+            </p>
+            <div className="grid gap-6 md:grid-cols-2">
+              {MATERIAL_GROUPS.map((g) => (
+                <div key={g.title}>
+                  <h3 className="text-lg font-semibold text-white mb-2">{g.title}</h3>
+                  <p className="text-gray-400 text-sm md:text-base">{g.text}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-6 text-gray-400">
+              Siemens, Schneider, Legrand, Viko, Philips, Prysmian ve HES gibi bilinen markaların ürünlerini satıyoruz.
+            </p>
           </div>
 
           <p className="text-gray-400 text-lg text-center max-w-3xl mx-auto mt-12 leading-relaxed">

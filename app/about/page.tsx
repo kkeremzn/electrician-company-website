@@ -38,6 +38,17 @@ const stats = [
   { icon: Target, value: '98%', label: 'Müşteri Memnuniyeti' },
 ]
 
+const FACTS = [
+  ['Kuruluş', "1990, Rize"],
+  ['Faaliyet alanı', 'Elektrik malzemeleri satışı ve elektrikçi hizmetleri'],
+  ['Adres', 'Müftü Mahallesi Atatürk Caddesi No: 560, 53950 Merkez / Rize'],
+  ['Telefon', '0 536 810 85 53 · 0 464 214 06 64'],
+  ['Çalışma saatleri', 'Pazartesi–Cumartesi 09:00–19:00'],
+  ['Hizmet bölgesi', "Rize Merkez ve Rize'nin tüm ilçeleri"],
+  ['Başlıca hizmetler', 'Elektrik tesisatı, arıza tespiti, kompanzasyon panosu, LED aydınlatma, endüstriyel elektrik'],
+  ['Satılan markalar', 'Siemens, Schneider, Legrand, Viko, Philips, Prysmian, HES'],
+]
+
 export default function AboutPage() {
   return (
     <main className="min-h-screen pt-20">
@@ -59,9 +70,9 @@ export default function AboutPage() {
             transition={{ duration: 0.6 }}
             className="glass rounded-2xl p-8 md:p-12 mb-20 border border-neon-blue/20"
           >
-            <h3 className="text-3xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
+            <h2 className="text-3xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
               Hikayemiz
-            </h3>
+            </h2>
             <div className="space-y-4 text-gray-300 text-lg leading-relaxed">
               <p>
                 Temizler Elektrik, hem konut hem de ticari müşterilere yüksek kaliteli elektrik malzemeleri ve profesyonel hizmetler sunma misyonuyla kuruldu. Küçük bir mağaza olarak başlayan işletmemiz, kapsamlı bir elektrik çözümleri sağlayıcısına dönüştü.
@@ -79,6 +90,21 @@ export default function AboutPage() {
               </p>
             </div>
           </motion.div>
+
+          {/* Quick facts, written to be quoted as-is by search engines and AI answers */}
+          <div className="glass rounded-2xl p-8 md:p-12 mb-20 border border-neon-blue/20">
+            <h2 className="text-3xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
+              Kısaca Temizler Elektrik
+            </h2>
+            <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2 text-gray-300">
+              {FACTS.map(([term, detail]) => (
+                <div key={term}>
+                  <dt className="text-sm text-gray-400">{term}</dt>
+                  <dd className="text-white">{detail}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
 
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-20">

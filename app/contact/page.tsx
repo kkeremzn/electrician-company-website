@@ -136,9 +136,9 @@ export default function ContactPage() {
               transition={{ duration: 0.6 }}
               className="glass rounded-2xl p-8 border border-neon-blue/20"
             >
-              <h3 className="text-2xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
+              <h2 className="text-2xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
                 Bize Mesaj Gönderin
-              </h3>
+              </h2>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label htmlFor="name" className="block text-gray-300 mb-2">
@@ -243,9 +243,9 @@ export default function ContactPage() {
               transition={{ duration: 0.6 }}
               className="glass rounded-2xl p-8 border border-neon-blue/20"
             >
-              <h3 className="text-2xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
+              <h2 className="text-2xl font-bold mb-6 bg-gradient-to-r from-neon-blue to-neon-orange bg-clip-text text-transparent">
                 Bizi Bulun
-              </h3>
+              </h2>
               <div className="w-full h-96 rounded-lg overflow-hidden border border-neon-blue/20">
                 <iframe
                   src="https://www.google.com/maps?q=41.02449423956182,40.53419301759395&output=embed&hl=tr"

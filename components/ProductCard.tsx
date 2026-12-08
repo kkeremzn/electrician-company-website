@@ -12,6 +12,18 @@ interface Product {
   description?: string
 }
 
+const CATEGORY_LABELS: Record<string, string> = {
+  Cables: 'Kablo',
+  Fuses: 'Sigorta',
+  'LED Products': 'LED Ürünler',
+  Lamps: 'Ampul',
+  Panels: 'Pano',
+  'Plastic Parts': 'Plastik Malzeme',
+  Sockets: 'Priz',
+  Switches: 'Anahtar',
+  Tools: 'El Aleti',
+}
+
 interface ProductCardProps {
   product: Product
   index: number
@@ -50,7 +62,7 @@ export default function ProductCard({ product, index }: ProductCardProps) {
           </div>
         )}
         <div className="absolute top-2 right-2 px-2 py-1 bg-primary-dark/80 rounded text-xs text-neon-blue">
-          {product.category}
+          {CATEGORY_LABELS[product.category] ?? product.category}
         </div>
       </div>
       
