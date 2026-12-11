@@ -3,7 +3,7 @@ import JsonLd from '@/components/JsonLd'
 import { breadcrumbJsonLd } from '@/lib/seo'
 
 const title = 'Referanslar: Rize Elektrik Projeleri'
-const description = 'Temizler Elektrik referansları: Çaykur, Çaykur Rizespor, Recep Tayyip Erdoğan Üniversitesi, Rize İl Özel İdaresi, Sağlık Bakanlığı ve daha fazlası için elektrik tesisatı ve malzeme tedariki.'
+const description = "Temizler Elektrik referansları: Çaykur, Çaykur Rizespor, RTEÜ, Rize İl Özel İdaresi ve Sağlık Bakanlığı için elektrik tesisatı ve malzeme tedariki."
 
 export const metadata: Metadata = {
   title,

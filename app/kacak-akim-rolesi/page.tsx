@@ -4,8 +4,7 @@ import GuidePage from '@/components/GuidePage'
 import { SITE_URL } from '@/lib/seo'
 
 const title = "Kaçak Akım Rölesi Neden Atar? Rize'de Ev Elektrik Güvenliği"
-const description =
-  "Kaçak akım rölesi ne işe yarar, neden sık atar, nasıl test edilir? Rize'nin nemli ikliminde evlerde elektrik güvenliği için bilmeniz gerekenler. Temizler Elektrik."
+const description = "Kaçak akım rölesi ne işe yarar, neden sık atar, nasıl test edilir? Rize'nin nemli ikliminde evde elektrik güvenliği için bilmeniz gerekenler."
 
 export const metadata: Metadata = {
   title: { absolute: title },

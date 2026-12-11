@@ -4,8 +4,7 @@ import JsonLd from '@/components/JsonLd'
 import { SITE_URL, localBusinessJsonLd, websiteJsonLd } from '@/lib/seo'
 
 const title = 'Temizler Elektrik | Rize Elektrik Malzemeleri ve Elektrikçi'
-const description =
-  "Rize elektrik malzemeleri ve elektrikçi hizmetleri — Temizler Elektrik. 1990'dan beri Rize'de elektrik tesisatı, arıza tespiti, kompanzasyon panosu, kablo, LED aydınlatma, priz ve anahtar. ☎ 0 536 810 85 53"
+const description = "Rize'de 1990'dan beri elektrik malzemeleri ve elektrikçi hizmeti: tesisat, arıza tespiti, kompanzasyon panosu, LED aydınlatma. ☎ 0 536 810 85 53"
 
 export const viewport: Viewport = {
   themeColor: '#050710',

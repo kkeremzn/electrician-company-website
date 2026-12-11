@@ -3,7 +3,7 @@ import JsonLd from '@/components/JsonLd'
 import { breadcrumbJsonLd } from '@/lib/seo'
 
 const title = 'İletişim: Rize Elektrikçi Adres ve Telefon'
-const description = 'Temizler Elektrik Rize iletişim: Müftü Mahallesi Atatürk Caddesi No: 560, Merkez, Rize. ☎ 0 536 810 85 53 – 0 464 214 06 64. Pzt–Cmt 09:00–19:00. Elektrikçi ve elektrik malzemesi için arayın.'
+const description = "Temizler Elektrik Rize: Müftü Mah. Atatürk Cad. No: 560, Merkez. ☎ 0 536 810 85 53 · 0 464 214 06 64. Pazartesi–Cumartesi 09:00–19:00."
 
 export const metadata: Metadata = {
   title,

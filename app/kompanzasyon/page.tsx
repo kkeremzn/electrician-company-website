@@ -4,8 +4,7 @@ import GuidePage from '@/components/GuidePage'
 import { SITE_URL } from '@/lib/seo'
 
 const title = 'Rize Kompanzasyon Panosu: Kurulum, Bakım ve Reaktif Ceza'
-const description =
-  "Rize'de kompanzasyon panosu kurulumu ve bakımı. Reaktif enerji bedeli neden gelir, çay fabrikalarında sezon sonu kapasitif ceza riski, kondansatör ve röle değişimi."
+const description = "Rize'de kompanzasyon panosu kurulumu ve bakımı. Reaktif ceza neden gelir, çay fabrikalarında sezon sonu kapasitif ceza riski, kondansatör değişimi."
 
 export const metadata: Metadata = {
   title: { absolute: title },
